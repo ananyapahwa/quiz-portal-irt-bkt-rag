@@ -1,0 +1,1978 @@
+{
+ "concepts": [
+  {
+   "code": "E01",
+   "name": "Electric Charge",
+   "topic": "Electric Current and Potential Difference",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E02",
+   "name": "Electric Current",
+   "topic": "Electric Current and Potential Difference",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E05",
+   "name": "Conventional Direction of Current",
+   "topic": "Electric Current and Potential Difference",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E06",
+   "name": "Electric Circuit",
+   "topic": "Electric Current and Potential Difference",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E07",
+   "name": "Ammeter",
+   "topic": "Electric Current and Potential Difference",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E08",
+   "name": "Electric Potential Difference",
+   "topic": "Electric Current and Potential Difference",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E10",
+   "name": "Voltmeter",
+   "topic": "Electric Current and Potential Difference",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E11",
+   "name": "Cell / Battery",
+   "topic": "Electric Current and Potential Difference",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E13",
+   "name": "Ohm's Law",
+   "topic": "Ohm's Law and Resistance",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E14",
+   "name": "Resistance",
+   "topic": "Ohm's Law and Resistance",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E16",
+   "name": "V-I Graph",
+   "topic": "Ohm's Law and Resistance",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E17",
+   "name": "Resistor & Rheostat",
+   "topic": "Ohm's Law and Resistance",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E19",
+   "name": "Factors Affecting Resistance",
+   "topic": "Ohm's Law and Resistance",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E20",
+   "name": "Resistivity",
+   "topic": "Ohm's Law and Resistance",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E21",
+   "name": "Conductors vs Insulators",
+   "topic": "Ohm's Law and Resistance",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E24",
+   "name": "Circuit Diagram Symbols",
+   "topic": "Electric Current and Potential Difference",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E25",
+   "name": "Series Combination of Resistors",
+   "topic": "Series and Parallel Combination of Resistors",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E29",
+   "name": "Parallel Combination of Resistors",
+   "topic": "Series and Parallel Combination of Resistors",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E33",
+   "name": "Series vs Parallel — Comparison",
+   "topic": "Series and Parallel Combination of Resistors",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E35",
+   "name": "Heating Effect of Electric Current",
+   "topic": "Heating Effect of Electric Current and Electric Power",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E36",
+   "name": "Joule's Law of Heating",
+   "topic": "Heating Effect of Electric Current and Electric Power",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E37",
+   "name": "Applications of Heating Effect",
+   "topic": "Heating Effect of Electric Current and Electric Power",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E38",
+   "name": "Electric Bulb Filament",
+   "topic": "Heating Effect of Electric Current and Electric Power",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E39",
+   "name": "Electric Fuse",
+   "topic": "Heating Effect of Electric Current and Electric Power",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E40",
+   "name": "Electric Power",
+   "topic": "Heating Effect of Electric Current and Electric Power",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E42",
+   "name": "Kilowatt-hour (Unit)",
+   "topic": "Heating Effect of Electric Current and Electric Power",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E43",
+   "name": "Overloading & Short Circuit",
+   "topic": "Heating Effect of Electric Current and Electric Power",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E45",
+   "name": "Domestic Electric Circuits",
+   "topic": "Heating Effect of Electric Current and Electric Power",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E46",
+   "name": "Earth Wire / Live / Neutral",
+   "topic": "Heating Effect of Electric Current and Electric Power",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E50",
+   "name": "Domestic Circuit Safety",
+   "topic": "Heating Effect of Electric Current and Electric Power",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E51",
+   "name": "Series vs Parallel in Domestic Wiring",
+   "topic": "Heating Effect of Electric Current and Electric Power",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "E52",
+   "name": "Short Circuit in Domestic Supply",
+   "topic": "Heating Effect of Electric Current and Electric Power",
+   "chapter": "Electricity"
+  },
+  {
+   "code": "M01",
+   "name": "Magnetic Field",
+   "topic": "Magnetic Field and Field Lines",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M02",
+   "name": "Magnetic Field Lines",
+   "topic": "Magnetic Field and Field Lines",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M03",
+   "name": "Properties of Magnetic Field Lines",
+   "topic": "Magnetic Field and Field Lines",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M04",
+   "name": "Bar Magnet",
+   "topic": "Magnetic Field and Field Lines",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M05",
+   "name": "Magnetic Poles — Like and Unlike",
+   "topic": "Magnetic Field and Field Lines",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M06",
+   "name": "Compass Needle",
+   "topic": "Magnetic Field and Field Lines",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M08",
+   "name": "Magnetic Effect of Electric Current",
+   "topic": "Magnetic Field due to a Current-Carrying Conductor",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M09",
+   "name": "Oersted's Experiment",
+   "topic": "Magnetic Field due to a Current-Carrying Conductor",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M10",
+   "name": "Magnetic Field due to Straight Wire",
+   "topic": "Magnetic Field due to a Current-Carrying Conductor",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M12",
+   "name": "Right-Hand Thumb Rule",
+   "topic": "Magnetic Field due to a Current-Carrying Conductor",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M13",
+   "name": "Magnetic Field due to Circular Loop",
+   "topic": "Magnetic Field due to a Current-Carrying Conductor",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M15",
+   "name": "Solenoid",
+   "topic": "Magnetic Field due to a Current-Carrying Conductor",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M17",
+   "name": "Electromagnet",
+   "topic": "Magnetic Field due to a Current-Carrying Conductor",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M18",
+   "name": "Force on Current-Carrying Conductor",
+   "topic": "Force on a Current-Carrying Conductor and Electric Motor",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M20",
+   "name": "Fleming's Left-Hand Rule",
+   "topic": "Force on a Current-Carrying Conductor and Electric Motor",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M28",
+   "name": "Reversal of Current and Field Direction",
+   "topic": "Magnetic Field due to a Current-Carrying Conductor",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M29",
+   "name": "Maxwell's Corkscrew Rule",
+   "topic": "Magnetic Field due to a Current-Carrying Conductor",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M30",
+   "name": "Uniform Magnetic Field",
+   "topic": "Magnetic Field due to a Current-Carrying Conductor",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M31",
+   "name": "Electric Motor — Principle",
+   "topic": "Force on a Current-Carrying Conductor and Electric Motor",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M32",
+   "name": "Electric Motor — Construction & Working",
+   "topic": "Force on a Current-Carrying Conductor and Electric Motor",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M33",
+   "name": "Electromagnetic Induction",
+   "topic": "Electromagnetic Induction and Electric Generator",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M34",
+   "name": "AC Generator / Dynamo",
+   "topic": "Electromagnetic Induction and Electric Generator",
+   "chapter": "Magnetic Effects of Electric Current"
+  },
+  {
+   "code": "M35",
+   "name": "Galvanometer",
+   "topic": "Force on a Current-Carrying Conductor and Electric Motor",
+   "chapter": "Magnetic Effects of Electric Current"
+  }
+ ],
+ "edges": [
+  {
+   "from": "E01",
+   "to": "E02"
+  },
+  {
+   "from": "E01",
+   "to": "E05"
+  },
+  {
+   "from": "E01",
+   "to": "E08"
+  },
+  {
+   "from": "E02",
+   "to": "E05"
+  },
+  {
+   "from": "E02",
+   "to": "E06"
+  },
+  {
+   "from": "E02",
+   "to": "E07"
+  },
+  {
+   "from": "E02",
+   "to": "E13"
+  },
+  {
+   "from": "E02",
+   "to": "E14"
+  },
+  {
+   "from": "E02",
+   "to": "M01"
+  },
+  {
+   "from": "E02",
+   "to": "M08"
+  },
+  {
+   "from": "E06",
+   "to": "E07"
+  },
+  {
+   "from": "E06",
+   "to": "E10"
+  },
+  {
+   "from": "E06",
+   "to": "E24"
+  },
+  {
+   "from": "E08",
+   "to": "E10"
+  },
+  {
+   "from": "E08",
+   "to": "E11"
+  },
+  {
+   "from": "E08",
+   "to": "E13"
+  },
+  {
+   "from": "E08",
+   "to": "E14"
+  },
+  {
+   "from": "E13",
+   "to": "E16"
+  },
+  {
+   "from": "E13",
+   "to": "E35"
+  },
+  {
+   "from": "E14",
+   "to": "E16"
+  },
+  {
+   "from": "E14",
+   "to": "E17"
+  },
+  {
+   "from": "E14",
+   "to": "E19"
+  },
+  {
+   "from": "E14",
+   "to": "E25"
+  },
+  {
+   "from": "E14",
+   "to": "E29"
+  },
+  {
+   "from": "E14",
+   "to": "E35"
+  },
+  {
+   "from": "E19",
+   "to": "E20"
+  },
+  {
+   "from": "E20",
+   "to": "E21"
+  },
+  {
+   "from": "E21",
+   "to": "E38"
+  },
+  {
+   "from": "E25",
+   "to": "E33"
+  },
+  {
+   "from": "E25",
+   "to": "E45"
+  },
+  {
+   "from": "E29",
+   "to": "E33"
+  },
+  {
+   "from": "E29",
+   "to": "E45"
+  },
+  {
+   "from": "E29",
+   "to": "E51"
+  },
+  {
+   "from": "E35",
+   "to": "E36"
+  },
+  {
+   "from": "E35",
+   "to": "E40"
+  },
+  {
+   "from": "E36",
+   "to": "E37"
+  },
+  {
+   "from": "E36",
+   "to": "E39"
+  },
+  {
+   "from": "E37",
+   "to": "E38"
+  },
+  {
+   "from": "E39",
+   "to": "E43"
+  },
+  {
+   "from": "E39",
+   "to": "E50"
+  },
+  {
+   "from": "E40",
+   "to": "E42"
+  },
+  {
+   "from": "E43",
+   "to": "E45"
+  },
+  {
+   "from": "E43",
+   "to": "E52"
+  },
+  {
+   "from": "E45",
+   "to": "E46"
+  },
+  {
+   "from": "E45",
+   "to": "E50"
+  },
+  {
+   "from": "E45",
+   "to": "E51"
+  },
+  {
+   "from": "E45",
+   "to": "E52"
+  },
+  {
+   "from": "M01",
+   "to": "M02"
+  },
+  {
+   "from": "M01",
+   "to": "M04"
+  },
+  {
+   "from": "M01",
+   "to": "M08"
+  },
+  {
+   "from": "M01",
+   "to": "M18"
+  },
+  {
+   "from": "M01",
+   "to": "M33"
+  },
+  {
+   "from": "M02",
+   "to": "M03"
+  },
+  {
+   "from": "M02",
+   "to": "M10"
+  },
+  {
+   "from": "M02",
+   "to": "M30"
+  },
+  {
+   "from": "M04",
+   "to": "M05"
+  },
+  {
+   "from": "M04",
+   "to": "M06"
+  },
+  {
+   "from": "M05",
+   "to": "M06"
+  },
+  {
+   "from": "M06",
+   "to": "M09"
+  },
+  {
+   "from": "M08",
+   "to": "M09"
+  },
+  {
+   "from": "M08",
+   "to": "M10"
+  },
+  {
+   "from": "M08",
+   "to": "M13"
+  },
+  {
+   "from": "M08",
+   "to": "M18"
+  },
+  {
+   "from": "M08",
+   "to": "M33"
+  },
+  {
+   "from": "M09",
+   "to": "M28"
+  },
+  {
+   "from": "M10",
+   "to": "M12"
+  },
+  {
+   "from": "M10",
+   "to": "M13"
+  },
+  {
+   "from": "M10",
+   "to": "M28"
+  },
+  {
+   "from": "M12",
+   "to": "M15"
+  },
+  {
+   "from": "M12",
+   "to": "M20"
+  },
+  {
+   "from": "M12",
+   "to": "M29"
+  },
+  {
+   "from": "M13",
+   "to": "M15"
+  },
+  {
+   "from": "M15",
+   "to": "M17"
+  },
+  {
+   "from": "M15",
+   "to": "M30"
+  },
+  {
+   "from": "M18",
+   "to": "M20"
+  },
+  {
+   "from": "M18",
+   "to": "M31"
+  },
+  {
+   "from": "M18",
+   "to": "M35"
+  },
+  {
+   "from": "M20",
+   "to": "M31"
+  },
+  {
+   "from": "M31",
+   "to": "M32"
+  },
+  {
+   "from": "M33",
+   "to": "M34"
+  }
+ ],
+ "items": {
+  "E01": [
+   {
+    "id": "q_006",
+    "text": "What is the magnitude of the charge on one electron?",
+    "a": 0.94,
+    "b": -0.84,
+    "c": 0.25
+   },
+   {
+    "id": "q_011",
+    "text": "Approximately how many electrons make up a charge of one coulomb? (e = 1.6 × 10⁻¹⁹ C)",
+    "a": 1.56,
+    "b": 0.3,
+    "c": 0.25
+   }
+  ],
+  "E02": [
+   {
+    "id": "q_001",
+    "text": "What is the SI unit of electric current?",
+    "a": 0.78,
+    "b": -1.47,
+    "c": 0.25
+   },
+   {
+    "id": "q_007",
+    "text": "In a metal wire, which particles carry the electric current?",
+    "a": 1.08,
+    "b": -0.72,
+    "c": 0.25
+   },
+   {
+    "id": "q_016",
+    "text": "Electrons drift through a wire very slowly, yet a bulb lights almost instantly when the switch is closed. Why?",
+    "a": 1.0,
+    "b": 0.01,
+    "c": 0.25
+   },
+   {
+    "id": "q_008",
+    "text": "A current of 0.5 A flows through a lamp for 10 minutes. How much charge passes through the lamp?",
+    "a": 1.26,
+    "b": 0.13,
+    "c": 0.25
+   },
+   {
+    "id": "q_014",
+    "text": "A charge of 120 C flows through a wire in one minute. What is the current?",
+    "a": 1.55,
+    "b": 0.45,
+    "c": 0.25
+   },
+   {
+    "id": "q_017",
+    "text": "A steady current of 3.2 A flows through a wire. How many electrons pass a cross-section of the wire in one second? (e = 1.6 × 10⁻¹⁹ C)",
+    "a": 1.34,
+    "b": 0.75,
+    "c": 0.25
+   },
+   {
+    "id": "q_018",
+    "text": "A charge of 60 C flows through a bulb in 2 minutes while the potential difference across it is 6 V. What are the current through the bulb and the energy transferred?",
+    "a": 1.6,
+    "b": 1.13,
+    "c": 0.25
+   },
+   {
+    "id": "q_022",
+    "text": "A graph of charge Q (y-axis) passing through a wire against time t (x-axis) is a straight line through the origin. What does its slope represent?",
+    "a": 1.48,
+    "b": 1.57,
+    "c": 0.25
+   }
+  ],
+  "E05": [
+   {
+    "id": "q_003",
+    "text": "What is the direction of conventional current in the external part of a circuit?",
+    "a": 0.99,
+    "b": -0.53,
+    "c": 0.25
+   }
+  ],
+  "E06": [
+   {
+    "id": "q_012",
+    "text": "A bulb, a cell and a switch are connected in series. What happens to the current when the switch is opened?",
+    "a": 1.3,
+    "b": -0.21,
+    "c": 0.25
+   }
+  ],
+  "E07": [
+   {
+    "id": "q_002",
+    "text": "How is an ammeter connected in a circuit to measure the current through a resistor?",
+    "a": 0.83,
+    "b": -1.24,
+    "c": 0.25
+   },
+   {
+    "id": "q_019",
+    "text": "A student wrongly connects the ammeter in parallel with a resistor and the voltmeter in series with the battery. What will the meters most likely show?",
+    "a": 1.94,
+    "b": 1.68,
+    "c": 0.25
+   }
+  ],
+  "E08": [
+   {
+    "id": "q_004",
+    "text": "One volt is equal to which of the following?",
+    "a": 1.06,
+    "b": -1.14,
+    "c": 0.25
+   },
+   {
+    "id": "q_009",
+    "text": "How much work is done in moving a charge of 2 C across two points having a potential difference of 12 V?",
+    "a": 1.29,
+    "b": 0.25,
+    "c": 0.25
+   },
+   {
+    "id": "q_015",
+    "text": "How much energy does a 9 V battery give to each coulomb of charge that passes through it?",
+    "a": 1.56,
+    "b": 0.51,
+    "c": 0.25
+   },
+   {
+    "id": "q_021",
+    "text": "Point A is at 10 V and point B is at 4 V. How much work is needed to move a charge of +3 C from B to A?",
+    "a": 1.44,
+    "b": 0.92,
+    "c": 0.25
+   },
+   {
+    "id": "q_020",
+    "text": "A 12 V battery does 3600 J of work pushing charge round a circuit in 5 minutes. What is the current?",
+    "a": 1.79,
+    "b": 1.28,
+    "c": 0.25
+   }
+  ],
+  "E10": [
+   {
+    "id": "q_010",
+    "text": "Why is a voltmeter designed to have a very high resistance?",
+    "a": 1.05,
+    "b": -0.38,
+    "c": 0.25
+   },
+   {
+    "id": "q_013",
+    "text": "Which instrument measures potential difference, and how is it connected?",
+    "a": 1.27,
+    "b": -0.12,
+    "c": 0.25
+   }
+  ],
+  "E11": [
+   {
+    "id": "q_005",
+    "text": "Which component maintains a potential difference across the ends of a circuit?",
+    "a": 0.85,
+    "b": -1.0,
+    "c": 0.25
+   }
+  ],
+  "E13": [
+   {
+    "id": "q_023",
+    "text": "According to Ohm's law, at constant temperature the potential difference across a conductor is:",
+    "a": 1.1,
+    "b": -1.48,
+    "c": 0.25
+   },
+   {
+    "id": "q_035",
+    "text": "At constant temperature, the potential difference across a resistor is doubled. What happens to the current?",
+    "a": 1.21,
+    "b": -0.27,
+    "c": 0.25
+   },
+   {
+    "id": "q_030",
+    "text": "A potential difference of 12 V is applied across a 4 Ω resistor. What current flows through it?",
+    "a": 1.25,
+    "b": -0.02,
+    "c": 0.25
+   },
+   {
+    "id": "q_033",
+    "text": "An electric bulb draws a current of 0.5 A from a 220 V supply. What is the resistance of its filament?",
+    "a": 1.28,
+    "b": 0.19,
+    "c": 0.25
+   },
+   {
+    "id": "q_036",
+    "text": "A current of 1.5 A flows through a 2 Ω resistor. What is the potential difference across it?",
+    "a": 1.51,
+    "b": 0.29,
+    "c": 0.25
+   }
+  ],
+  "E14": [
+   {
+    "id": "q_028",
+    "text": "One ohm is equal to:",
+    "a": 0.89,
+    "b": -1.01,
+    "c": 0.25
+   }
+  ],
+  "E16": [
+   {
+    "id": "q_025",
+    "text": "For an ohmic conductor, a graph is drawn with potential difference V on the y-axis and current I on the x-axis. What does the slope of the graph represent?",
+    "a": 1.23,
+    "b": -0.89,
+    "c": 0.25
+   },
+   {
+    "id": "q_034",
+    "text": "On a V–I graph (V on the y-axis), the line for resistor P is steeper than the line for resistor Q. What can you conclude?",
+    "a": 1.39,
+    "b": 0.46,
+    "c": 0.25
+   },
+   {
+    "id": "q_041",
+    "text": "A student claims that a filament bulb obeys Ohm's law at all voltages. Which statement best evaluates this claim?",
+    "a": 1.58,
+    "b": 1.58,
+    "c": 0.25
+   }
+  ],
+  "E17": [
+   {
+    "id": "q_027",
+    "text": "Which device is used to change the current in a circuit without changing the voltage source?",
+    "a": 0.95,
+    "b": -1.13,
+    "c": 0.25
+   }
+  ],
+  "E19": [
+   {
+    "id": "q_026",
+    "text": "Two wires are made of the same metal and have the same length, but one is thicker. How does the resistance of the thicker wire compare?",
+    "a": 1.11,
+    "b": -0.68,
+    "c": 0.25
+   },
+   {
+    "id": "q_031",
+    "text": "The length of a wire is doubled while its cross-sectional area and material stay the same. What happens to its resistance?",
+    "a": 1.3,
+    "b": 0.08,
+    "c": 0.25
+   },
+   {
+    "id": "q_038",
+    "text": "Wire A has length L and area A. Wire B is of the same material with length 2L and area 2A. How do their resistances compare?",
+    "a": 1.63,
+    "b": 0.55,
+    "c": 0.25
+   },
+   {
+    "id": "q_040",
+    "text": "A copper wire is 10 m long with a cross-sectional area of 1.7 × 10⁻⁶ m². If the resistivity of copper is 1.7 × 10⁻⁸ Ω m, what is the resistance of the wire?",
+    "a": 1.61,
+    "b": 0.73,
+    "c": 0.25
+   },
+   {
+    "id": "q_039",
+    "text": "A wire of resistance R is stretched uniformly until its length is doubled, keeping its volume constant. What is its new resistance?",
+    "a": 1.5,
+    "b": 0.99,
+    "c": 0.25
+   },
+   {
+    "id": "q_042",
+    "text": "A 20 Ω wire is cut into two equal halves, and the two halves are connected in parallel. What is the equivalent resistance?",
+    "a": 1.82,
+    "b": 1.19,
+    "c": 0.25
+   },
+   {
+    "id": "q_043",
+    "text": "The diameter of a wire is halved while its length and material are unchanged. What happens to its resistance?",
+    "a": 1.72,
+    "b": 1.3,
+    "c": 0.25
+   }
+  ],
+  "E20": [
+   {
+    "id": "q_024",
+    "text": "What is the SI unit of resistivity?",
+    "a": 0.72,
+    "b": -1.25,
+    "c": 0.25
+   },
+   {
+    "id": "q_037",
+    "text": "How does the resistivity of a metal change when its temperature rises?",
+    "a": 1.2,
+    "b": -0.12,
+    "c": 0.25
+   },
+   {
+    "id": "q_044",
+    "text": "A student finds that doubling the length of a wire doubles its resistance and concludes that the resistivity has also doubled. Evaluate this conclusion.",
+    "a": 1.76,
+    "b": 1.75,
+    "c": 0.25
+   }
+  ],
+  "E21": [
+   {
+    "id": "q_029",
+    "text": "Which of these materials has the highest resistivity?",
+    "a": 0.92,
+    "b": -0.6,
+    "c": 0.25
+   },
+   {
+    "id": "q_032",
+    "text": "Why are alloys such as nichrome used in the heating elements of electric irons and toasters?",
+    "a": 1.09,
+    "b": -0.34,
+    "c": 0.25
+   }
+  ],
+  "E25": [
+   {
+    "id": "q_045",
+    "text": "In a series combination of resistors, which quantity is the same for every resistor?",
+    "a": 0.89,
+    "b": -1.47,
+    "c": 0.25
+   },
+   {
+    "id": "q_051",
+    "text": "In a series circuit, how is the source voltage related to the voltages across the individual resistors?",
+    "a": 0.95,
+    "b": -0.89,
+    "c": 0.25
+   },
+   {
+    "id": "q_048",
+    "text": "Resistors of 2 Ω, 3 Ω and 5 Ω are connected in series. What is the equivalent resistance?",
+    "a": 1.13,
+    "b": -0.76,
+    "c": 0.25
+   },
+   {
+    "id": "q_050",
+    "text": "Two 10 Ω resistors are connected in series. What is the equivalent resistance?",
+    "a": 1.23,
+    "b": -0.61,
+    "c": 0.25
+   },
+   {
+    "id": "q_055",
+    "text": "Three bulbs are connected in series to a battery. If one bulb fuses, what happens to the other two?",
+    "a": 1.38,
+    "b": -0.32,
+    "c": 0.25
+   },
+   {
+    "id": "q_054",
+    "text": "Resistors of 2 Ω and 4 Ω are connected in series across a 12 V battery. What is the potential difference across the 4 Ω resistor?",
+    "a": 1.24,
+    "b": 0.19,
+    "c": 0.25
+   },
+   {
+    "id": "q_061",
+    "text": "You have three 6 Ω resistors. How should you connect them to obtain an equivalent resistance of 9 Ω?",
+    "a": 1.63,
+    "b": 0.85,
+    "c": 0.25
+   },
+   {
+    "id": "q_062",
+    "text": "A 4 Ω resistor is connected in series with a parallel combination of 6 Ω and 3 Ω, and the circuit is connected to a 12 V battery. What current does the battery supply?",
+    "a": 1.72,
+    "b": 1.12,
+    "c": 0.25
+   },
+   {
+    "id": "q_064",
+    "text": "You have four 4 Ω resistors. What are the maximum and minimum equivalent resistances you can obtain by using all four?",
+    "a": 1.64,
+    "b": 1.31,
+    "c": 0.25
+   },
+   {
+    "id": "q_066",
+    "text": "A 4 Ω resistor is in series with a parallel pair of 6 Ω and 3 Ω, across a 12 V battery. What current flows through the 6 Ω resistor?",
+    "a": 1.52,
+    "b": 1.47,
+    "c": 0.25
+   },
+   {
+    "id": "q_063",
+    "text": "A 60 W bulb and a 100 W bulb (both rated for 220 V) are connected in series to a 220 V supply. Which bulb glows more brightly, and why?",
+    "a": 1.82,
+    "b": 1.71,
+    "c": 0.25
+   }
+  ],
+  "E29": [
+   {
+    "id": "q_046",
+    "text": "How does the equivalent resistance of a parallel combination compare with the individual resistances?",
+    "a": 1.06,
+    "b": -1.29,
+    "c": 0.25
+   },
+   {
+    "id": "q_049",
+    "text": "In a parallel combination of resistors, which quantity is the same across every resistor?",
+    "a": 0.87,
+    "b": -1.14,
+    "c": 0.25
+   },
+   {
+    "id": "q_059",
+    "text": "Another resistor is added in parallel to an existing parallel circuit connected to a battery. What happens to the total current drawn from the battery?",
+    "a": 1.16,
+    "b": -0.27,
+    "c": 0.25
+   },
+   {
+    "id": "q_060",
+    "text": "What is the equivalent resistance of n identical resistors, each of resistance R, connected in parallel?",
+    "a": 1.27,
+    "b": -0.16,
+    "c": 0.25
+   },
+   {
+    "id": "q_052",
+    "text": "Two 6 Ω resistors are connected in parallel. What is their equivalent resistance?",
+    "a": 1.23,
+    "b": -0.03,
+    "c": 0.25
+   },
+   {
+    "id": "q_053",
+    "text": "Resistors of 4 Ω and 12 Ω are connected in parallel. What is the equivalent resistance?",
+    "a": 1.46,
+    "b": 0.06,
+    "c": 0.25
+   },
+   {
+    "id": "q_056",
+    "text": "Three 6 Ω resistors are connected in parallel across a 12 V battery. What total current does the battery supply?",
+    "a": 1.48,
+    "b": 0.34,
+    "c": 0.25
+   },
+   {
+    "id": "q_057",
+    "text": "Resistors of 3 Ω and 6 Ω are connected in parallel. What is the equivalent resistance?",
+    "a": 1.49,
+    "b": 0.4,
+    "c": 0.25
+   },
+   {
+    "id": "q_058",
+    "text": "Resistors of 10 Ω and 15 Ω are connected in parallel across a 6 V battery. What current flows through the 10 Ω resistor?",
+    "a": 1.52,
+    "b": 0.55,
+    "c": 0.25
+   },
+   {
+    "id": "q_065",
+    "text": "Resistors of 2 Ω, 3 Ω and 6 Ω are connected in parallel across a 6 V battery. What total current does the battery supply?",
+    "a": 1.39,
+    "b": 0.92,
+    "c": 0.25
+   }
+  ],
+  "E33": [
+   {
+    "id": "q_047",
+    "text": "Why are household appliances connected in parallel rather than in series?",
+    "a": 1.14,
+    "b": -0.97,
+    "c": 0.25
+   }
+  ],
+  "E35": [
+   {
+    "id": "q_076",
+    "text": "A current of 2 A flows through a 5 Ω resistor for 10 s. How much heat is produced?",
+    "a": 1.2,
+    "b": 0.2,
+    "c": 0.25
+   }
+  ],
+  "E36": [
+   {
+    "id": "q_067",
+    "text": "Which expression correctly gives the heat produced in a resistor according to Joule's law?",
+    "a": 0.77,
+    "b": -1.41,
+    "c": 0.25
+   },
+   {
+    "id": "q_077",
+    "text": "The current through a heating element is doubled while its resistance stays the same. How does the heat produced in the same time change?",
+    "a": 1.09,
+    "b": -0.36,
+    "c": 0.25
+   },
+   {
+    "id": "q_082",
+    "text": "The resistance of a heater is doubled while the current through it is kept the same. How does the heat produced in the same time change?",
+    "a": 1.33,
+    "b": -0.11,
+    "c": 0.25
+   }
+  ],
+  "E37": [
+   {
+    "id": "q_072",
+    "text": "Which of these appliances does NOT mainly depend on the heating effect of current?",
+    "a": 1.1,
+    "b": -0.61,
+    "c": 0.25
+   }
+  ],
+  "E38": [
+   {
+    "id": "q_081",
+    "text": "Why are incandescent bulbs filled with an inert gas such as argon or nitrogen?",
+    "a": 1.38,
+    "b": -0.23,
+    "c": 0.25
+   },
+   {
+    "id": "q_085",
+    "text": "Why is tungsten, rather than copper, used for the filament of an incandescent bulb?",
+    "a": 1.91,
+    "b": 1.49,
+    "c": 0.25
+   }
+  ],
+  "E39": [
+   {
+    "id": "q_073",
+    "text": "How is a fuse connected in a household circuit?",
+    "a": 0.87,
+    "b": -0.84,
+    "c": 0.25
+   },
+   {
+    "id": "q_069",
+    "text": "Which property must the wire of an electric fuse have?",
+    "a": 0.96,
+    "b": -0.71,
+    "c": 0.25
+   },
+   {
+    "id": "q_088",
+    "text": "A 2 kW heater is to be used on a 220 V supply. Is a 5 A fuse suitable for it?",
+    "a": 1.68,
+    "b": 1.73,
+    "c": 0.25
+   }
+  ],
+  "E40": [
+   {
+    "id": "q_071",
+    "text": "What is the SI unit of electric power?",
+    "a": 0.98,
+    "b": -1.02,
+    "c": 0.25
+   },
+   {
+    "id": "q_075",
+    "text": "A bulb draws 0.5 A from a 220 V supply. What is its power?",
+    "a": 1.42,
+    "b": 0.07,
+    "c": 0.25
+   },
+   {
+    "id": "q_078",
+    "text": "A bulb is rated 100 W, 220 V. What is the resistance of its filament when it is working normally?",
+    "a": 1.52,
+    "b": 0.29,
+    "c": 0.25
+   },
+   {
+    "id": "q_079",
+    "text": "An electric iron is rated 1100 W, 220 V. What current does it draw?",
+    "a": 1.28,
+    "b": 0.47,
+    "c": 0.25
+   },
+   {
+    "id": "q_086",
+    "text": "A 100 W bulb and a 60 W bulb are connected in parallel to a 220 V supply. What total current is drawn from the supply?",
+    "a": 1.37,
+    "b": 0.94,
+    "c": 0.25
+   },
+   {
+    "id": "q_084",
+    "text": "Two identical resistors are first connected in series and then in parallel across the same voltage source. What is the ratio of total power in series to total power in parallel?",
+    "a": 1.65,
+    "b": 1.13,
+    "c": 0.25
+   },
+   {
+    "id": "q_087",
+    "text": "The coil of a heater is cut to half its length and connected to the same supply voltage. What happens to its power?",
+    "a": 1.57,
+    "b": 1.38,
+    "c": 0.25
+   }
+  ],
+  "E42": [
+   {
+    "id": "q_068",
+    "text": "What is the commercial unit of electrical energy used on electricity bills?",
+    "a": 0.99,
+    "b": -1.27,
+    "c": 0.25
+   },
+   {
+    "id": "q_070",
+    "text": "How many joules are there in one kilowatt hour?",
+    "a": 0.85,
+    "b": -1.14,
+    "c": 0.25
+   },
+   {
+    "id": "q_074",
+    "text": "A 1000 W heater is used for 2 hours every day. How many units (kWh) of energy does it use in 30 days?",
+    "a": 1.5,
+    "b": 0.01,
+    "c": 0.25
+   },
+   {
+    "id": "q_080",
+    "text": "How much electrical energy does a 500 W appliance use in 4 hours?",
+    "a": 1.47,
+    "b": 0.53,
+    "c": 0.25
+   },
+   {
+    "id": "q_083",
+    "text": "Five 60 W bulbs are each used for 6 hours a day for 30 days. If electricity costs ₹5 per unit, what is the total cost?",
+    "a": 1.32,
+    "b": 0.85,
+    "c": 0.25
+   }
+  ],
+  "M01": [
+   {
+    "id": "q_089",
+    "text": "What is the SI unit of magnetic field strength?",
+    "a": 0.89,
+    "b": -1.47,
+    "c": 0.25
+   },
+   {
+    "id": "q_095",
+    "text": "A magnetic field has both magnitude and direction. It is therefore a:",
+    "a": 0.96,
+    "b": -0.72,
+    "c": 0.25
+   },
+   {
+    "id": "q_106",
+    "text": "Two identical bar magnets are placed with their north poles facing each other. What is true at the point exactly midway between them?",
+    "a": 1.56,
+    "b": 0.93,
+    "c": 0.25
+   }
+  ],
+  "M02": [
+   {
+    "id": "q_091",
+    "text": "Why do two magnetic field lines never intersect?",
+    "a": 1.09,
+    "b": -0.57,
+    "c": 0.25
+   },
+   {
+    "id": "q_096",
+    "text": "What does the closeness (density) of magnetic field lines in a region indicate?",
+    "a": 1.39,
+    "b": -0.33,
+    "c": 0.25
+   },
+   {
+    "id": "q_101",
+    "text": "Iron filings sprinkled on a card over a bar magnet arrange themselves in a pattern. What does this pattern show?",
+    "a": 1.11,
+    "b": 0.13,
+    "c": 0.25
+   },
+   {
+    "id": "q_102",
+    "text": "How is a uniform magnetic field represented with field lines?",
+    "a": 1.15,
+    "b": 0.24,
+    "c": 0.25
+   },
+   {
+    "id": "q_107",
+    "text": "A student states that magnetic field lines are real physical threads coming out of a magnet. How should this be evaluated?",
+    "a": 1.63,
+    "b": 1.56,
+    "c": 0.25
+   }
+  ],
+  "M03": [
+   {
+    "id": "q_090",
+    "text": "Outside a bar magnet, in which direction do the magnetic field lines run?",
+    "a": 0.77,
+    "b": -1.33,
+    "c": 0.25
+   },
+   {
+    "id": "q_097",
+    "text": "Inside a bar magnet, in which direction do the magnetic field lines run?",
+    "a": 1.38,
+    "b": -0.2,
+    "c": 0.25
+   },
+   {
+    "id": "q_105",
+    "text": "In a field-line diagram of a bar magnet, where is the magnetic field strongest?",
+    "a": 1.72,
+    "b": 0.82,
+    "c": 0.25
+   },
+   {
+    "id": "q_109",
+    "text": "Near Earth's geographic north pole, in which direction do the magnetic field lines point?",
+    "a": 1.69,
+    "b": 1.33,
+    "c": 0.25
+   }
+  ],
+  "M04": [
+   {
+    "id": "q_098",
+    "text": "A bar magnet is broken into two equal halves. Which statement is correct?",
+    "a": 1.3,
+    "b": 0.42,
+    "c": 0.25
+   },
+   {
+    "id": "q_110",
+    "text": "A student states that a magnet attracts all metals. How should this be evaluated?",
+    "a": 1.72,
+    "b": 1.69,
+    "c": 0.25
+   }
+  ],
+  "M05": [
+   {
+    "id": "q_093",
+    "text": "What happens when the north poles of two magnets are brought close together?",
+    "a": 0.76,
+    "b": -1.01,
+    "c": 0.25
+   },
+   {
+    "id": "q_099",
+    "text": "A compass is placed close to the north pole of a bar magnet. How will the north end of the compass needle point?",
+    "a": 1.06,
+    "b": -0.14,
+    "c": 0.25
+   },
+   {
+    "id": "q_100",
+    "text": "The Earth's geographic north pole region behaves as which kind of magnetic pole?",
+    "a": 1.22,
+    "b": -0.05,
+    "c": 0.25
+   },
+   {
+    "id": "q_104",
+    "text": "You have two identical-looking iron bars; one is a magnet. Which observation confirms that a bar is a magnet?",
+    "a": 1.4,
+    "b": 0.54,
+    "c": 0.25
+   }
+  ],
+  "M06": [
+   {
+    "id": "q_092",
+    "text": "A freely suspended compass needle comes to rest. Its north pole points towards:",
+    "a": 0.92,
+    "b": -1.14,
+    "c": 0.25
+   },
+   {
+    "id": "q_094",
+    "text": "Which simple device is used to find the direction of a magnetic field at a point?",
+    "a": 1.05,
+    "b": -0.9,
+    "c": 0.25
+   },
+   {
+    "id": "q_103",
+    "text": "A small compass is placed at a point near a magnet. The direction of the magnetic field at that point is the direction in which:",
+    "a": 1.34,
+    "b": 0.34,
+    "c": 0.25
+   },
+   {
+    "id": "q_108",
+    "text": "A compass needle placed in Earth's magnetic field turns to point north but does not move bodily towards the north. Why?",
+    "a": 1.72,
+    "b": 1.16,
+    "c": 0.25
+   }
+  ],
+  "M09": [
+   {
+    "id": "q_111",
+    "text": "Who first showed that an electric current produces a magnetic field?",
+    "a": 0.78,
+    "b": -1.46,
+    "c": 0.25
+   }
+  ],
+  "M10": [
+   {
+    "id": "q_112",
+    "text": "What is the shape of the magnetic field lines around a long straight current-carrying wire?",
+    "a": 0.95,
+    "b": -1.29,
+    "c": 0.25
+   },
+   {
+    "id": "q_115",
+    "text": "The strength of the magnetic field around a straight current-carrying wire depends on:",
+    "a": 0.99,
+    "b": -1.0,
+    "c": 0.25
+   },
+   {
+    "id": "q_118",
+    "text": "How does the magnetic field around a straight current-carrying wire change as you move farther from the wire?",
+    "a": 1.14,
+    "b": -0.37,
+    "c": 0.25
+   },
+   {
+    "id": "q_130",
+    "text": "The current in a straight wire is doubled and you measure the field at twice the original distance. How does the new field compare with the original?",
+    "a": 1.54,
+    "b": 1.22,
+    "c": 0.25
+   },
+   {
+    "id": "q_131",
+    "text": "Two long parallel wires carry equal currents in the same direction. What is the magnetic field exactly midway between them?",
+    "a": 1.78,
+    "b": 1.34,
+    "c": 0.25
+   }
+  ],
+  "M12": [
+   {
+    "id": "q_113",
+    "text": "Which rule gives the direction of the magnetic field around a straight current-carrying conductor?",
+    "a": 1.07,
+    "b": -1.17,
+    "c": 0.25
+   },
+   {
+    "id": "q_119",
+    "text": "Current flows vertically upward through a straight wire. When viewed from above, the magnetic field lines around the wire run:",
+    "a": 1.58,
+    "b": 0.32,
+    "c": 0.25
+   },
+   {
+    "id": "q_126",
+    "text": "A horizontal wire carrying current from south to north is held just above a compass. Which way does the north end of the needle deflect?",
+    "a": 1.23,
+    "b": 0.51,
+    "c": 0.25
+   }
+  ],
+  "M13": [
+   {
+    "id": "q_120",
+    "text": "Which change will increase the magnetic field at the centre of a circular current-carrying coil?",
+    "a": 1.36,
+    "b": -0.22,
+    "c": 0.25
+   },
+   {
+    "id": "q_123",
+    "text": "What do the magnetic field lines look like at the centre of a circular current-carrying loop?",
+    "a": 1.11,
+    "b": -0.02,
+    "c": 0.25
+   },
+   {
+    "id": "q_127",
+    "text": "A circular loop lies in the plane of the page, and current flows through it clockwise. What is the direction of the magnetic field at the centre of the loop?",
+    "a": 1.73,
+    "b": 0.79,
+    "c": 0.25
+   }
+  ],
+  "M15": [
+   {
+    "id": "q_116",
+    "text": "The magnetic field outside a current-carrying solenoid resembles the field of a:",
+    "a": 1.09,
+    "b": -0.82,
+    "c": 0.25
+   },
+   {
+    "id": "q_114",
+    "text": "What is the nature of the magnetic field inside a long current-carrying solenoid?",
+    "a": 0.91,
+    "b": -0.67,
+    "c": 0.25
+   },
+   {
+    "id": "q_124",
+    "text": "Which change makes the magnetic field inside a solenoid much stronger without changing the current?",
+    "a": 1.32,
+    "b": 0.12,
+    "c": 0.25
+   },
+   {
+    "id": "q_128",
+    "text": "Looking at one end of a solenoid, you see the current flowing anticlockwise. That end of the solenoid behaves as:",
+    "a": 1.62,
+    "b": 0.95,
+    "c": 0.25
+   }
+  ],
+  "M17": [
+   {
+    "id": "q_117",
+    "text": "An electromagnet behaves like a magnet:",
+    "a": 1.15,
+    "b": -0.61,
+    "c": 0.25
+   },
+   {
+    "id": "q_121",
+    "text": "Which material is best for the core of an electromagnet?",
+    "a": 1.03,
+    "b": -0.11,
+    "c": 0.25
+   },
+   {
+    "id": "q_125",
+    "text": "Which material is most suitable for making a permanent magnet using a solenoid?",
+    "a": 1.26,
+    "b": 0.21,
+    "c": 0.25
+   },
+   {
+    "id": "q_129",
+    "text": "Why is soft iron preferred to steel for the core of an electromagnet used in a scrapyard crane?",
+    "a": 1.76,
+    "b": 1.51,
+    "c": 0.25
+   },
+   {
+    "id": "q_132",
+    "text": "You need to make a strong permanent magnet using a solenoid. Which choice is best?",
+    "a": 1.85,
+    "b": 1.67,
+    "c": 0.25
+   }
+  ],
+  "M18": [
+   {
+    "id": "q_136",
+    "text": "When is the force on a current-carrying conductor in a magnetic field the largest?",
+    "a": 1.18,
+    "b": -0.69,
+    "c": 0.25
+   },
+   {
+    "id": "q_139",
+    "text": "The force on a current-carrying conductor in a magnetic field is reversed when:",
+    "a": 0.96,
+    "b": -0.52,
+    "c": 0.25
+   },
+   {
+    "id": "q_142",
+    "text": "The directions of both the current and the magnetic field acting on a conductor are reversed. What happens to the force on the conductor?",
+    "a": 1.15,
+    "b": -0.27,
+    "c": 0.25
+   },
+   {
+    "id": "q_144",
+    "text": "A straight wire carrying current is placed parallel to a uniform magnetic field. What force does it experience?",
+    "a": 1.0,
+    "b": 0.02,
+    "c": 0.25
+   },
+   {
+    "id": "q_151",
+    "text": "Which of the following changes would NOT increase the magnitude of the force on a current-carrying conductor in a magnetic field?",
+    "a": 1.52,
+    "b": 1.18,
+    "c": 0.25
+   },
+   {
+    "id": "q_152",
+    "text": "Two long parallel wires carry currents in the same direction. What happens to the wires?",
+    "a": 1.83,
+    "b": 1.37,
+    "c": 0.25
+   }
+  ],
+  "M20": [
+   {
+    "id": "q_133",
+    "text": "Which rule gives the direction of the force on a current-carrying conductor in a magnetic field?",
+    "a": 1.1,
+    "b": -1.38,
+    "c": 0.25
+   },
+   {
+    "id": "q_134",
+    "text": "In Fleming's left-hand rule, what does the middle finger represent?",
+    "a": 0.91,
+    "b": -1.26,
+    "c": 0.25
+   },
+   {
+    "id": "q_137",
+    "text": "In Fleming's left-hand rule, what does the thumb represent?",
+    "a": 0.9,
+    "b": -0.98,
+    "c": 0.25
+   },
+   {
+    "id": "q_141",
+    "text": "A horizontal wire carries current towards the east in a magnetic field that points north. What is the direction of the force on the wire?",
+    "a": 1.56,
+    "b": 0.43,
+    "c": 0.25
+   },
+   {
+    "id": "q_147",
+    "text": "A vertical wire carries current upward in a magnetic field directed from east to west. What is the direction of the force on the wire?",
+    "a": 1.38,
+    "b": 0.55,
+    "c": 0.25
+   },
+   {
+    "id": "q_149",
+    "text": "A beam of electrons moves towards the east through a magnetic field directed vertically downward. In which direction is the beam deflected?",
+    "a": 1.5,
+    "b": 0.78,
+    "c": 0.25
+   },
+   {
+    "id": "q_153",
+    "text": "An alpha particle (positively charged) moves towards the north in a magnetic field directed vertically upward. In which direction is it deflected?",
+    "a": 1.84,
+    "b": 1.52,
+    "c": 0.25
+   }
+  ],
+  "M28": [
+   {
+    "id": "q_122",
+    "text": "A wire carrying current is held over a compass and the needle deflects east. If the current is reversed, what happens to the deflection?",
+    "a": 1.27,
+    "b": 0.44,
+    "c": 0.25
+   }
+  ],
+  "M31": [
+   {
+    "id": "q_135",
+    "text": "An electric motor converts:",
+    "a": 0.77,
+    "b": -1.12,
+    "c": 0.25
+   },
+   {
+    "id": "q_154",
+    "text": "Which of these devices does NOT work on the principle of the force on a current-carrying conductor in a magnetic field?",
+    "a": 1.52,
+    "b": 1.77,
+    "c": 0.25
+   }
+  ],
+  "M32": [
+   {
+    "id": "q_138",
+    "text": "Which part of a DC motor rotates?",
+    "a": 1.07,
+    "b": -0.9,
+    "c": 0.25
+   },
+   {
+    "id": "q_140",
+    "text": "What is the function of the split-ring commutator in a DC electric motor?",
+    "a": 1.03,
+    "b": -0.31,
+    "c": 0.25
+   },
+   {
+    "id": "q_143",
+    "text": "Which change would increase the speed of rotation of a simple DC motor?",
+    "a": 1.39,
+    "b": -0.11,
+    "c": 0.25
+   },
+   {
+    "id": "q_145",
+    "text": "What is the role of the carbon brushes in a DC motor?",
+    "a": 1.37,
+    "b": 0.12,
+    "c": 0.25
+   },
+   {
+    "id": "q_146",
+    "text": "Why do commercial motors use electromagnets instead of permanent magnets?",
+    "a": 1.25,
+    "b": 0.2,
+    "c": 0.25
+   },
+   {
+    "id": "q_148",
+    "text": "Why is the coil of a commercial motor wound on a soft iron core?",
+    "a": 1.39,
+    "b": 0.31,
+    "c": 0.25
+   },
+   {
+    "id": "q_150",
+    "text": "If the split-ring commutator of a DC motor were replaced by two plain slip rings, how would the coil behave?",
+    "a": 1.48,
+    "b": 0.99,
+    "c": 0.25
+   }
+  ],
+  "M33": [
+   {
+    "id": "q_155",
+    "text": "Who discovered electromagnetic induction?",
+    "a": 0.81,
+    "b": -1.45,
+    "c": 0.25
+   },
+   {
+    "id": "q_156",
+    "text": "Which rule gives the direction of the induced current in a conductor moving in a magnetic field?",
+    "a": 1.01,
+    "b": -1.27,
+    "c": 0.25
+   },
+   {
+    "id": "q_160",
+    "text": "What does a galvanometer detect?",
+    "a": 0.86,
+    "b": -0.85,
+    "c": 0.25
+   },
+   {
+    "id": "q_161",
+    "text": "In Fleming's right-hand rule, what does the middle finger represent?",
+    "a": 1.06,
+    "b": -0.72,
+    "c": 0.25
+   },
+   {
+    "id": "q_157",
+    "text": "Under which condition is a current induced in a coil?",
+    "a": 1.09,
+    "b": -0.54,
+    "c": 0.25
+   },
+   {
+    "id": "q_162",
+    "text": "A bar magnet is held stationary inside a coil connected to a galvanometer. What does the galvanometer show?",
+    "a": 1.01,
+    "b": -0.36,
+    "c": 0.25
+   },
+   {
+    "id": "q_163",
+    "text": "A magnet is pushed into a coil, first slowly and then quickly. How does the galvanometer deflection compare?",
+    "a": 1.35,
+    "b": -0.2,
+    "c": 0.25
+   },
+   {
+    "id": "q_167",
+    "text": "A coil is moved towards a stationary magnet. What happens?",
+    "a": 1.21,
+    "b": 0.13,
+    "c": 0.25
+   },
+   {
+    "id": "q_168",
+    "text": "How does increasing the number of turns in a coil affect the induced current for the same magnet movement?",
+    "a": 1.3,
+    "b": 0.22,
+    "c": 0.25
+   },
+   {
+    "id": "q_169",
+    "text": "A straight conductor is moved parallel to the magnetic field lines. What current is induced?",
+    "a": 1.13,
+    "b": 0.3,
+    "c": 0.25
+   },
+   {
+    "id": "q_165",
+    "text": "When the north pole of a magnet is pushed into a coil, the galvanometer needle deflects to the right. What happens when the north pole is pulled out of the coil?",
+    "a": 1.25,
+    "b": 0.57,
+    "c": 0.25
+   },
+   {
+    "id": "q_172",
+    "text": "Two insulated coils are wound on the same iron core. The current in the first coil is switched on and then kept steady. What does a galvanometer connected to the second coil show?",
+    "a": 1.63,
+    "b": 1.04,
+    "c": 0.25
+   },
+   {
+    "id": "q_174",
+    "text": "A horizontal straight wire is moved vertically upward through a horizontal magnetic field pointing north. In which direction does the induced current flow?",
+    "a": 1.48,
+    "b": 1.2,
+    "c": 0.25
+   },
+   {
+    "id": "q_173",
+    "text": "A student claims that a very strong magnet kept at rest inside a coil will induce a larger current than a weak magnet moving in and out. Evaluate the claim.",
+    "a": 1.88,
+    "b": 1.56,
+    "c": 0.25
+   }
+  ],
+  "M34": [
+   {
+    "id": "q_158",
+    "text": "What is the frequency of the alternating current supplied to homes in India?",
+    "a": 0.86,
+    "b": -1.1,
+    "c": 0.25
+   },
+   {
+    "id": "q_159",
+    "text": "An electric generator converts:",
+    "a": 0.99,
+    "b": -0.97,
+    "c": 0.25
+   },
+   {
+    "id": "q_164",
+    "text": "What is the key difference between a DC generator and an AC generator?",
+    "a": 1.11,
+    "b": -0.12,
+    "c": 0.25
+   },
+   {
+    "id": "q_166",
+    "text": "Why is AC preferred over DC for transmitting electric power over long distances?",
+    "a": 1.02,
+    "b": -0.04,
+    "c": 0.25
+   },
+   {
+    "id": "q_170",
+    "text": "In an AC generator, what do the carbon brushes connect?",
+    "a": 1.02,
+    "b": 0.47,
+    "c": 0.25
+   },
+   {
+    "id": "q_171",
+    "text": "In an AC generator, how many times does the direction of the induced current reverse during one complete rotation of the coil?",
+    "a": 1.73,
+    "b": 0.79,
+    "c": 0.25
+   },
+   {
+    "id": "q_175",
+    "text": "The coil of an AC generator is made to rotate twice as fast. What happens to the frequency of the output current?",
+    "a": 1.83,
+    "b": 1.4,
+    "c": 0.25
+   },
+   {
+    "id": "q_176",
+    "text": "Why does a bicycle dynamo lamp glow more brightly when the cyclist pedals faster?",
+    "a": 1.69,
+    "b": 1.7,
+    "c": 0.25
+   }
+  ]
+ }
+}

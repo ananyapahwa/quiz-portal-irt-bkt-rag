@@ -237,6 +237,18 @@ export const StudentChapters: React.FC = () => {
                                   </button>
                                 )}
                               </div>
+                              {/* Extra quizzes on the same topic (e.g. a fixed practice set) */}
+                              {learned && topic.quizzes.slice(1).map(q => (
+                                <button
+                                  key={q.id}
+                                  className="btn btn-outline"
+                                  style={{ fontSize: '12px', padding: '7px 12px' }}
+                                  title={q.adaptive ? 'Adaptive quiz' : 'Everyone gets the same questions'}
+                                  onClick={() => handleStartRequest(q)}
+                                >
+                                  {q.title}{q.adaptive ? '' : ' · Fixed'}
+                                </button>
+                              ))}
                             </div>
                           );
                         })}

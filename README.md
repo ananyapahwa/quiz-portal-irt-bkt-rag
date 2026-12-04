@@ -145,6 +145,12 @@ After seeding, create accounts via the signup page:
 - **PTM Report** — One-click printable Parent-Teacher Meeting PDF
 - **Knowledge Graph** — Full class mastery visualization
 
+### Knowledge Graph Simulation (for presentations)
+Open **`http://localhost:5173/simulation`** (no login, no backend needed). Two students take the same Electricity quiz and both get the same Ohm's Law question wrong. The concept graph then shows why: one trace finds a weak prerequisite, the other finds the slip is in Ohm's Law itself.
+- **Space** play/pause · **← / →** step · **M** show the BKT maths · **★ key moment** jumps to the shared mistake
+- **⇄ flip answer** changes any answer and recomputes everything after it (what-if)
+- The maths in `frontend/src/sim/engine.ts` is a port of the production BKT, EAP θ and learning-path code. Graph and items come from `dev.db` via `backend/scripts/export_sim_graph.py`.
+
 ---
 
 ## 📋 Excel Question Upload Format

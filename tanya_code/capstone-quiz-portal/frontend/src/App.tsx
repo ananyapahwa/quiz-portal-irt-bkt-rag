@@ -19,6 +19,7 @@ import { AiTutor } from './pages/student/AiTutor';
 import { StudyList } from './pages/student/StudyList';
 import { KnowledgeGraph } from './pages/teacher/KnowledgeGraph';
 import { StudentSkillTree } from './pages/student/StudentSkillTree';
+import { Simulation } from './pages/Simulation';
 
 // Hide the top bar during a timed quiz so the exam screen stays distraction-free
 const ShellTopBar: React.FC = () => {
@@ -27,11 +28,19 @@ const ShellTopBar: React.FC = () => {
   return <TopBar />;
 };
 
+// Full-screen presentation pages, outside the login shell
+const PublicPages: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const { pathname } = useLocation();
+  if (pathname.startsWith('/simulation')) return <Simulation />;
+  return <>{children}</>;
+};
+
 const AppContent: React.FC = () => {
   const { isAuthenticated, user } = useAuth();
 
   return (
     <BrowserRouter>
+      <PublicPages>
       <div className="app-container">
         {/* Only render Sidebar for authenticated users, hiding it on login */}
         {isAuthenticated && <Sidebar />}
@@ -137,6 +146,7 @@ const AppContent: React.FC = () => {
           </div>
         </div>
       </div>
+      </PublicPages>
     </BrowserRouter>
   );
 };
