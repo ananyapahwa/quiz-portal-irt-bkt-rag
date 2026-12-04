@@ -38,6 +38,7 @@ export const Sidebar: React.FC = () => {
             <NavLink to="/teacher/chapters" className={linkClass}><IconLayers />Chapters</NavLink>
             <NavLink to="/teacher/quizzes" className={linkClass}><IconUpload />Quizzes</NavLink>
             <NavLink to="/teacher/knowledge-graph" className={linkClass}><IconGraph />Knowledge Graph</NavLink>
+            <NavLink to="/teacher/graph-replay" className={linkClass}><IconGraph />Graph Replay</NavLink>
           </>
         ) : (
           <>
@@ -45,6 +46,7 @@ export const Sidebar: React.FC = () => {
             <NavLink to="/student/chapters" className={linkClass}><IconBook />My Modules</NavLink>
             <NavLink to="/student/history" className={linkClass}><IconCalendar />Quiz History</NavLink>
             <NavLink to="/student/skill-tree" className={linkClass}><IconTree />Skill Tree</NavLink>
+            <NavLink to="/student/graph-replay" className={linkClass}><IconGraph />Graph Replay</NavLink>
             <NavLink to="/student/ai-tutor" className={linkClass}><IconSpark />AI Tutor</NavLink>
           </>
         )}

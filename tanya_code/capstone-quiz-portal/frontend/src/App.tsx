@@ -20,6 +20,7 @@ import { AiTutor } from './pages/student/AiTutor';
 import { StudyList } from './pages/student/StudyList';
 import { KnowledgeGraph } from './pages/teacher/KnowledgeGraph';
 import { StudentSkillTree } from './pages/student/StudentSkillTree';
+import { GraphReplay } from './pages/GraphReplay';
 
 // Hide the top bar during a timed quiz so the exam screen stays distraction-free
 const ShellTopBar: React.FC = () => {
@@ -90,6 +91,11 @@ const AppContent: React.FC = () => {
                 <StudentSkillTree />
               </ProtectedRoute>
             } />
+            <Route path="/student/graph-replay" element={
+              <ProtectedRoute allowedRole="STUDENT">
+                <GraphReplay mode="student" />
+              </ProtectedRoute>
+            } />
             <Route path="/student/ai-tutor" element={
               <ProtectedRoute allowedRole="STUDENT">
                 <AiTutor />
@@ -127,6 +133,12 @@ const AppContent: React.FC = () => {
             <Route path="/teacher/knowledge-graph" element={
               <ProtectedRoute allowedRole="TEACHER">
                 <KnowledgeGraph />
+              </ProtectedRoute>
+            } />
+
+            <Route path="/teacher/graph-replay" element={
+              <ProtectedRoute allowedRole="TEACHER">
+                <GraphReplay mode="teacher" />
               </ProtectedRoute>
             } />
 
